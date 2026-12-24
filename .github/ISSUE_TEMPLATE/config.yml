@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A picture is wrong or a model is missing
+    url: https://vehicleimagery.com/contact
+    about: The images are not part of the repositories. Please send this through the contact form.
+  - name: Access, test key or contract
+    url: https://vehicleimagery.com/contact
+    about: Keys are issued on request. Tell us what you are building.
+  - name: Documentation
+    url: https://vehicleimagery.com/documentation
+    about: Endpoints, parameters and error codes.

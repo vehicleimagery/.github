@@ -1,0 +1,20 @@
+name: Idea
+description: Something this package could do better.
+title: "Idea: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The task behind the idea helps more than the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you solve it today?
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should change?
